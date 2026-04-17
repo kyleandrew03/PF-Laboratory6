@@ -1,0 +1,11 @@
+Reflection
+
+1. What does await do? Why do we need it? 
+await is used to pause a function until a promise is finished. We need it so the data is ready before we use it preventing errors or empty results.
+ 
+2. What happens if the API is down? How does our code handle that?
+If the API is down, the request fails. Our code shows an error message using catch.
+ 
+3. What’s the difference between try and catch? 
+try runs the code. 
+catch runs if there is an error.
